@@ -1,0 +1,19 @@
+train:
+  base_path: /scratch/dixiyao
+  model_path: controlnet/models/control_sd15_seg_fl.pth
+  model_config_path: ./ControlNet/models/cldm_v15.yaml
+  log_path: logs/test/fl/seg
+  condition: seg
+
+valid:
+  model_path: /scratch/dixiyao/plato/models/
+
+utils:
+  batch_size: 4
+  logger_freq: 300
+  seed: 999
+  training_dataset_size: 50000
+  training_epochs: 2
+
+
+

@@ -1,0 +1,19 @@
+train:
+  base_path: /scratch/dixiyao
+  model_path: plato/results/controlnet/lightning_logs/version_18126359/checkpoints/epoch=0-step=1249-v9.ckpt
+  model_config_path: ./ControlNet/models/cldm_v15.yaml
+  log_path: logs/test/fl
+  condition: canny
+
+valid:
+  model_path: /scratch/dixiyao/plato/models/
+
+utils:
+  batch_size: 4
+  logger_freq: 300
+  seed: 999
+  training_dataset_size: 50000
+  training_epochs: 2
+
+
+
